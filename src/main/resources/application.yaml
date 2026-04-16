@@ -1,3 +1,15 @@
+server:
+  port: 2828
 spring:
   application:
     name: gestion-construcciones-api
+  datasource:
+    url: jdbc:postgresql://db.htetzdkycgpnobbhqthb.supabase.co:5432/postgres?currentSchema=granite_resonance_db
+    username: postgres
+    password: ${SUPABASE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+    time-zone: America/Lima
+  jpa:
+    open-in-view: false
